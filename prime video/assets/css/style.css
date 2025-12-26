@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Amazon Ember';
+}
+:root {
+    --color-white:#fff;
+    --bg-header: #03050b;
+    --color-black:#000;
+    --color-green:#007300;
+}
+.container {
+    padding: 20px;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+.justify {
+    justify-content: center;
+}
+
+.aline-items {
+    align-items: center;
+}
+
+.gap {
+    gap: 10px;
+    margin-left: 10px;
+}
+
+/*---------- header section css ---------- */
+header {
+    background-color:var(--bg-header);
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.menus ul li a {
+    color:var(--color-white);
+    border-radius: 8px;
+    padding : 10px 15px;
+    transition: all 0.2s linear;
+}
+
+.menus ul {
+    margin-left: 20px;
+    gap: 15px;
+}
+
+.menus ul li a:hover {
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.utility {
+    color:var(--color-white);
+    transition: all 0.2s linear;
+    padding: 2px 5px;
+}
+
+.utility:hover {
+    background-color:var(--color-white);
+    color: var(--color-black);
+    border-radius: 2px;
+}
+
+.style {
+    width: 2px;
+    height: 30px;
+    background-color: gray;
+    margin-left: 10px;
+}
+
+.menus-items {
+    color: var(--color-white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    transition: all 0.2s linear;
+}
+
+.menus-items:hover {
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.en {
+    color: var(--color-white);
+    transition:  all 0.2s linear;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+}
+
+.en:hover {
+    background-color: var(--color-white);
+    color:var(--color-black);
+}
+
+.menus-1 {
+    color: var(--color-white);
+    transition: all 0.2s linear;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+}
+
+.menus-1:hover {
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.user-btn span {
+    background-image: url('../images/user-profile.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: block;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 5px solid transparent;
+}
+
+.user-btn span:hover {
+    border: 5px solid var(--color-white);
+}
+
+.join-btn {
+    background-color: #1A98FF;
+    color: var(--color-white);
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+.join-btn:hover {
+    box-shadow: 5px 5px 5px 3px rgba(85,109,126,0.504);
+}
+
+.btn {
+    margin-left: auto;
+    padding-right: 50px;
+}
+
+/*---------- main section css ---------- */
+
+main {
+    background-color: #00050d;
+}
+
+.sec-1 {
+    background-image: url('../images/img-1');
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-width: 710px;
+    background-position: right top;
+}
+.dsb {
+    color: var(--color-white);
+    align-items: center;
+    padding: 80px 0;
+}
+.dsb h1 {
+    font-size: xxx-large;
+    font-weight: 700;
+}
+.dsb p {
+    padding: 30px 0;
+    font-size: large;
+}
+.dsb button {
+    padding: 20px 25px;
+    margin: 20px 0;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: all 0.2s linear;
+    cursor: pointer;
+    font-size: large;
+}
+.dsb button:hover {
+    background-color: #f1f1f1;
+    color: #4d4d4d;
+    transform: scale(1.1);
+    box-shadow: 1px 1px 15px 1px gray;
+}
+.sec-2 {
+    background-image: url('../images/img-2');
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-width: 710px;
+    background-position: right top;
+}
+
+.sec-3 {
+    background-color: #00050d;
+    min-width: 800px;
+}
+.link {
+    padding: 100px 0;
+    width: 50%;
+    align-items: center;
+    margin-left: auto;
+}
+.link img {
+    padding: 3px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s linear;
+    margin-left: auto;
+}
+.link img:hover {
+    box-shadow: 1px 1px 15px -1px rgba(249,242,242,0.564);
+}
+
+/*----------- footer section css--------- */
+
+.footer {
+    background-color: #222222;
+    padding: 20px;
+}
+
+.home-section {
+    text-align: center;
+    color: #6cb5ec;
+}
+
+.home-section img {
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.home-section div p {
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.gap-footer {
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Amazon {
+    color: #7f9198;
+}
+
+/*----------- movie section css ----------- */
+
+.movie-section {
+    background-image: url('../images/colie-img.webp');
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-height: 550px;
+}
+.prime-logo {
+    padding: 50px 50px;
+}
+main {
+    background-color:var(--color-black);
+}
+.cooli-logo {
+    padding: 0 50px;
+    color: var(--color-white);
+    cursor: pointer;
+}
+.india {
+    padding: 30px 50px;
+    font-weight: 500;
+    font-size: larger;
+    cursor: pointer;
+    color: var(--color-green);
+}
+.dsb-1 {
+    padding: 10px 50px;
+    font-weight: 500;
+    font-size: larger;
+    color: var(--color-white);
+    max-width: 38%;
+    margin-top: 10px;
+}
+.w-50 {
+    width: 45%;
+}
+.button-movie {
+    margin: 10px 0;
+}
+.button-btn button {
+    margin-left: 50px;
+    padding: 5px 20px;
+    border-radius: 10px;
+    background-color: #33363d;
+    color: var(--color-white);
+    font-size: larger;
+    font-weight: 500;
+    transition: all 0.2s linear;
+}
+.button-btn button:hover {
+    background-color: #f1f1f1;
+    color: var(--color-black);
+}
+.button-btn span {
+    border-radius: 50%;
+    padding: 20px 20px;
+    padding-bottom: 15px;
+    margin-left: 20px;
+    text-align: center;
+    background-color: #33363d;
+    color: var(--color-white);
+    font-size: larger;
+    font-weight: 500;
+    transition: all 0.2s linear;
+    cursor: pointer;
+}
+.button-btn span:hover {
+    background-color: #f1f1f1;
+    color:var(--color-black);
+}
+.icon {
+    border-radius: 60%;
+}
+.bag-icon {
+    padding-left: 50px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+.bag-icon span {
+    color: var(--color-white);
+}
+.movie {
+    background-color: var(--color-black);
+    min-height: 600px;
+    padding: 20px 0px 10px 40px;
+}
+.movie-sec {
+    color: var(--color-white);
+    margin-top: 30px;
+}
+.English {
+    font-size: larger;
+    cursor: pointer;
+}
+.see {
+    padding: 0px 25px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 20px;
+}
+.movie-im {
+    padding: 10px 0;
+    border-radius: 30px;
+    color: var(--color-white);
+}
+.images ul li img {
+    border-radius: 20px;
+    padding: 0 15px;
+    transition: all 0.2s linear;
+    cursor: pointer;
+}
+.images ul li img:hover {
+    transform: scale(1.2);
+}
+.footer-1 {
+    background-color: var(--color-black);
+    padding: 20px;
+}
